@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>FootZone - Football World</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #071b15;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  padding: 20px;
+  background: #102820;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+header span {
+  color: #b9f36b;
+}
+
+.hero {
+  margin: 20px;
+  padding: 25px;
+  background: linear-gradient(135deg, #183d2e, #0d2a20);
+  border-radius: 20px;
+}
+
+.hero h1 {
+  font-size: 35px;
+  line-height: 1.2;
+}
+
+.hero h1 span {
+  color: #b9f36b;
+}
+
+.hero p {
+  color: #b6c9bf;
+}
+
+h2 {
+  margin: 20px;
+}
+
+.match {
+  background: #102820;
+  margin: 15px 20px;
+  padding: 20px;
+  border-radius: 16px;
+  border: 1px solid #244438;
+}
+
+.league {
+  color: #b9f36b;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.teams {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 25px 0;
+  text-align: center;
+}
+
+.team {
+  font-weight: bold;
+}
+
+.team div {
+  font-size: 35px;
+  margin-bottom: 10px;
+}
+
+.vs {
+  color: #b9f36b;
+  font-weight: bold;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: #b9f36b;
+  color: #071b15;
+  border: none;
+  border-radius: 12px;
+  font-weight: bold;
+  font-size: 15px;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  color: #9cb6aa;
+  font-size: 12px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  ⚽ Foot<span>Zone</span>
+</header>
+
+<section class="hero">
+  <p>THE HOME OF FOOTBALL</p>
+
+  <h1>
+    Every match.<br>
+    <span>Every moment.</span>
+  </h1>
+
+  <p>Your football world, all in one place.</p>
+</section>
+
+<h2>⚽ Match Centre</h2>
+
+<div class="match">
+  <div class="league">🏆 PREMIER LEAGUE</div>
+
+  <div class="teams">
+    <div class="team">
+      <div>🔴</div>
+      Liverpool
+    </div>
+
+    <div class="vs">VS</div>
+
+    <div class="team">
+      <div>🔵</div>
+      Man City
+    </div>
+  </div>
+
+  <button onclick="followTeam('Liverpool')">
+    ☆ Follow Liverpool
+  </button>
+</div>
+
+<div class="match">
+  <div class="league">🏆 LALIGA</div>
+
+  <div class="teams">
+    <div class="team">
+      <div>🔵🔴</div>
+      Barcelona
+    </div>
+
+    <div class="vs">VS</div>
+
+    <div class="team">
+      <div>⚪</div>
+      Real Madrid
+    </div>
+  </div>
+
+  <button onclick="followTeam('Barcelona')">
+    ☆ Follow Barcelona
+  </button>
+</div>
+
+<footer>
+  FootZone © 2026<br>
+  Your Football World.
+</footer>
+
+<script>
+function followTeam(team) {
+  alert("You are now following " + team + "!");
+}
+</script>
+
+</body>
+</html>
